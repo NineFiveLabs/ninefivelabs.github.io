@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 1250 1250">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
 <title>NineFiveLabs</title>
-<circle cx="625" cy="625" r="595" fill="#000C31"/>
-<circle cx="625" cy="625" r="551.614583333" fill="none" stroke="#DBAE2E" stroke-width="24.791666667"/>
-<path fill="#DBAE2E" fill-rule="evenodd" d="M323 901L470 720C371 766 250 690 250 560C250 458 329 386 434 386C542 386 620 465 620 573C620 679 545 770 452 901ZM347 560A85 84 0 1 0 517 560A85 84 0 1 0 347 560ZM653 395H962V478H738L734 574C846 496 999 587 999 726C999 829 916 912 811 912C713 912 636 840 627 742H716C725 785 760 819 807 819A91 92 0 1 0 731 670H643Z"/>
+<circle cx="48" cy="48" r="48" fill="#000C31"/>
+<circle cx="48" cy="48" r="44.5" fill="none" stroke="#FFCF43" stroke-width="2"/>
+<path fill="#FFCF43" fill-rule="evenodd" d="M23 67l10-14C13 55 12 27 32 27c14 0 20 13 12 25L34 67zm9-31a5 5 0 1 0 0 10 5 5 0 1 0 0-10M51 28h25v9H60l-.5 5C82 36 85 68 63 68c-7 0-12-3-15-8l8-5c4 7 12 5 12 0 0-5-6-7-10-3l-8-3z"/>
 </svg>
